@@ -130,7 +130,7 @@ $suspiciousPatterns = @(
     "HoverTotemModule", "LightDebugModule", "MaceBomberModule", "MaceSwapModule",
     "NameProtectModule", "PrimeChunkFinderModule", "ShieldBreakerModule", "SkinProtectModule",
     "SpawnerProtectModule", "StorageEspModule", "TriggerbotModule", "donutmacros", "fakeName",
-    "AntiTrap", "StaffList"
+    "AntiTrap", "StaffList", "kova", "base-finding"
 
 )
 
@@ -290,7 +290,8 @@ $cheatStrings = @(
     "Ａｕｔｏ＊ｃｒｙｓｔａｌ", "PrimeChunkFinder", "ＰｒｉｍｅＣｈｕｎｋＦｉｎｄｅｒ", "RTPBaseFinder", "ＲＴＰＢａｓｅＦｉｎｄｅｒ",
     "SeedChunkFinder", "ＳｅｅｄＣｈｕｎｋＦｉｎｄｅｒ", "SusChunkFinder", "ＳｕｓＣｈｕｎｋＦｉｎｄｅｒ", "MaceBomber",
     "ＭａｃｅＢｏｍｂｅｒ", "StaffAlarm", "ＳｔａｆｆＡｌａｒｍ", "Staffalarm", "Ｓｔａｆｆａｌａｒｍ", "staffalarm",
-    "ｓｔａｆｆａｌａｒｍ", "killaura", "ｋｉｌｌａｕｒａ", "TotemAura", "ＴｏｔｅｍＡｕｒａ", "mizu.client", "ｍｉｚｕ．ｃｌｉｅｎｔ"
+    "ｓｔａｆｆａｌａｒｍ", "killaura", "ｋｉｌｌａｕｒａ", "TotemAura", "ＴｏｔｅｍＡｕｒａ", "mizu.client", "ｍｉｚｕ．ｃｌｉｅｎｔ",
+    "Kova Client", "Ｋｏｖａ　Ｃｌｉｅｎｔ"
 
 )
 
